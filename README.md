@@ -1,11 +1,11 @@
 # House Rental & Booking Management System
-🏠 Overview
+# 🏠 Overview
 
 This project is a full-stack web application designed to simplify the process of searching, booking, and managing rental properties. It eliminates the need for manual house hunting by providing a centralized digital platform for tenants and property owners.
 
 The system allows users to explore available properties, view detailed information, and make bookings, while property owners can manage listings and track user interactions efficiently.
 
-# 🚀Features
+# 🚀 Features
 🔍 Advanced property search (location, price, type)
 🧑‍💼 Role-based access (Admin, Owner, User)
 🏘️ Property listing management (Add, Update, Delete)
@@ -15,7 +15,7 @@ The system allows users to explore available properties, view detailed informati
 🔐 Secure login and authentication
 🔔 Real-time updates and notifications
 
-# 🏗️System Architecture
+# 🏗️ System Architecture
 
 The application follows a 4-layer architecture:
 
@@ -24,7 +24,7 @@ Business Logic Layer → PHP (Core logic & processing)
 Web Server Layer → Apache (XAMPP/WAMP)
 Database Layer → MySQL (Data storage)
 
-# 🛠️Tech Stack
+# 🛠️ Tech Stack
 
 Frontend:
 
@@ -45,7 +45,7 @@ Server & Tools:
 XAMPP / WAMP
 Apache Server
 
-# 🗄️Database Design
+# 🗄️ Database Design
 
 The system uses a relational database with key entities:
 
@@ -59,7 +59,20 @@ Feedback
 
 Includes proper relationships and CRUD operations for efficient data management.
 
-# 🔐Authentication & Security
+# 🔐 Authentication & Security
 Session-based authentication
 Input validation (client-side & server-side)
 SQL injection prevention using escaping techniques
+
+# ⚠️ Limitations
+Runs on local server (not deployed)
+Booking cancellation feature not implemented
+Limited to specific location-based search
+
+# 🔮 Future Improvements
+🌐 Deploy to cloud (AWS / Vercel / Heroku)
+📱 Mobile-responsive UI enhancements
+💬 Real-time chat between users & owners
+🔎 Advanced filtering & recommendation system
+🔐 Improved security (JWT / OAuth)
+
